@@ -1,0 +1,119 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Mac OS X
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Local development environment files
+.env
+*.properties
+
+# Java Flight Recorder
+*.jfr
+
+# Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local configuration files
+*.local
+
+# Build output
+target/
+build/
+
+# Logs
+logs/
+*.log
+
+# Local History for Visual Studio Code
+.history/
+
+# Compiled source
+*.com
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Unit test reports
+TEST-*.xml
+
+# Checkstyle
+checkstyle.xml
+checkstyle-suppressions.xml
+
+# PMD
+pmd.xml
+
+# JUnit
+junitreports/
+
+# Java Executable Packager
+*.app/
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Virtual Machine crash logs
+hs_err_pid*
